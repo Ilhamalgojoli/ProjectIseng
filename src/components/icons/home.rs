@@ -1,0 +1,1 @@
+//! Home icon component scaffold.
